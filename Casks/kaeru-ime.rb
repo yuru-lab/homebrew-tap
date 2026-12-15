@@ -2,7 +2,7 @@ cask "kaeru-ime" do
   arch arm: "arm64"
 
   version "0.1.0"
-  sha256 arm: "9639d5d1feac96728257ed87173c149df1f8a22df9112d1619b2a6641e3799d1"
+  sha256 arm: "9f2c225643972c83b3c06605c82c0d8db860cc2e2ce21a37d4a770e2a9ff1e53"
 
   url "https://github.com/yuru-lab/kaeru-ime/releases/download/v#{version}/kaeru-ime-macos-#{arch}.tar.gz"
   name "Kaeru IME"
