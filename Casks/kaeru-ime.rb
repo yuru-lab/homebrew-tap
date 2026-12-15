@@ -4,10 +4,10 @@ cask "kaeru-ime" do
   version "0.1.0"
   sha256 arm: "9639d5d1feac96728257ed87173c149df1f8a22df9112d1619b2a6641e3799d1"
 
-  url "https://github.com/release/kaeru-ime-macos-arm64.tar.gz/releases/download/v#{version}/kaeru-ime-macos-#{arch}.tar.gz"
+  url "https://github.com/yuru-lab/kaeru-ime/releases/download/v#{version}/kaeru-ime-macos-#{arch}.tar.gz"
   name "Kaeru IME"
   desc "Local-first Japanese/Bilingual AI IME written in Pure Rust"
-  homepage "https://github.com/release/kaeru-ime-macos-arm64.tar.gz"
+  homepage "https://github.com/yuru-lab/kaeru-ime"
 
   depends_on macos: :sonoma
 
