@@ -1,8 +1,8 @@
 cask "kaeru-ime" do
   arch arm: "arm64"
 
-  version "0.2.0"
-  sha256 arm: "936cf8f5c7db62eb92866d61403f9470cec866ca32cbfded39a12a220ca02fa0"
+  version "0.3.0"
+  sha256 arm: "cf5f3ddb877c9c1724bbe809b70ad0cd85da53f29bca98b6ca0b7946288dca85"
 
   url "https://github.com/yuru-lab/kaeru-ime/releases/download/v#{version}/kaeru-ime-macos-#{arch}.tar.gz"
   name "Kaeru IME"
@@ -13,11 +13,13 @@ cask "kaeru-ime" do
 
   installer script: {
     executable: "#{staged_path}/kaeru-ime-macos-#{arch}/install.sh",
+    args:       ["--homebrew", "#{version}", "cf5f3ddb877c9c1724bbe809b70ad0cd85da53f29bca98b6ca0b7946288dca85"],
     sudo:       false,
   }
 
   uninstall script: {
     executable: "#{staged_path}/kaeru-ime-macos-#{arch}/uninstall.sh",
+    args:       ["--homebrew", "#{version}", "cf5f3ddb877c9c1724bbe809b70ad0cd85da53f29bca98b6ca0b7946288dca85"],
     sudo:       false,
   }
 
